@@ -19,3 +19,5 @@ Here are some ideas to get you started:
 🎓 Undergraduate @ SJTU  
 🔬 Research Intern @ SJTU X-LANCE  
 💡 Interested in Audio Understanding & Generation, Multimodal LLMs  
+📧 Email: liyaaaaalin@sjtu.edu.cn  
+💬 Feel free to contact me!  
