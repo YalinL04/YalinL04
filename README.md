@@ -14,7 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+🧑‍💻 I'm Yalin Li
 
 🎓 Undergraduate @ SJTU
+
 🔬 Research Intern @ SJTU X-LANCE
-🤖 Interested in Audio Understanding & Generation, Multimodal LLMs
+
+💡 Interested in Audio Understanding & Generation, Multimodal LLMs
