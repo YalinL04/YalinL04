@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+🎓 Undergraduate @ SJTU
+🔬 Research Intern @ SJTU X-LANCE
+🤖 Interested in Audio Understanding & Generation, Multimodal LLMs
